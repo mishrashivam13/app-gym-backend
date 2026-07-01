@@ -322,9 +322,19 @@ class LocalDB {
       }
     ];
 
-    const payments: Payment[] = [
-      { id: 'pay1', userId: 'u2', amount: 129.99, date: today, status: 'paid', planName: 'Premium Quarterly' }
-    ];
+const payments: Payment[] = [
+  {
+    id: 'pay1',
+    userId: 'u2',
+    amount: 129.99,
+    amountPaid: 129.99,
+    amountDue: 0,
+    paymentMode: 'Online',
+    date: today,
+    status: 'paid',
+    planName: 'Premium Quarterly'
+  }
+];
 
     const equipment: Equipment[] = [
       { id: 'eq1', name: 'Centrum Treadmill T100', status: 'working', lastServiceDate: today },
