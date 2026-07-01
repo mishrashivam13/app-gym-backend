@@ -1,0 +1,273 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "CentrumGym Admin",
+      "email": "admin@gym.com",
+      "password": "$2a$10$xPiw84nGHR9R8reFrZWwP../GAaUDPjwl2osrG2d5Q90TcNUtGWeu",
+      "role": "admin",
+      "phone": "+919999999999",
+      "membershipStatus": "active",
+      "joinedAt": "2026-07-01T10:54:44.218Z",
+      "dateOfBirth": "1990-07-01"
+    },
+    {
+      "id": "u2",
+      "name": "John Member",
+      "email": "member@gym.com",
+      "password": "$2a$10$xPiw84nGHR9R8reFrZWwP.dv3h.808PmL9uOY/ciEj6fWpY70VCVC",
+      "role": "member",
+      "phone": "+918888888888",
+      "trainerId": "u3",
+      "membershipStatus": "active",
+      "membershipPlanId": "p2",
+      "membershipExpiryDate": "2026-07-03T00:00:00.000Z",
+      "joinedAt": "2026-07-01T10:54:44.218Z",
+      "dateOfBirth": "1995-07-03",
+      "personalTrainingAddon": false,
+      "isDeactivated": false,
+      "isFrozen": false,
+      "fitnessGoals": "General Fitness"
+    },
+    {
+      "id": "u3",
+      "name": "Coach Sarah",
+      "email": "trainer@gym.com",
+      "password": "$2a$10$xPiw84nGHR9R8reFrZWwP.oe3kWtPY5RTYnQtxH.w3CURjxhw6nTu",
+      "role": "trainer",
+      "phone": "+917777777777",
+      "membershipStatus": "active",
+      "joinedAt": "2026-07-01T10:54:44.218Z",
+      "salary": 1800,
+      "dateOfBirth": "1992-07-05",
+      "staffAttendance": [
+        {
+          "id": "sa1",
+          "date": "2026-06-30",
+          "checkInTime": "08:55",
+          "checkOutTime": "17:02",
+          "status": "present"
+        },
+        {
+          "id": "sa2",
+          "date": "2026-06-29",
+          "checkInTime": "09:02",
+          "checkOutTime": "17:00",
+          "status": "present"
+        }
+      ],
+      "salaryLogs": [
+        {
+          "id": "sl1",
+          "amount": 1800,
+          "payDate": "2026-06-16",
+          "status": "paid"
+        }
+      ]
+    },
+    {
+      "id": "u_rec1",
+      "name": "Alice Receptionist",
+      "email": "receptionist@gym.com",
+      "password": "$2a$10$xPiw84nGHR9R8reFrZWwP.UawaU/EGheDqEmyiEWB1SYMY2CL4kY.",
+      "role": "receptionist",
+      "phone": "+917777777778",
+      "membershipStatus": "active",
+      "joinedAt": "2026-07-01T10:54:44.219Z",
+      "salary": 1200,
+      "dateOfBirth": "1996-07-10",
+      "staffAttendance": [
+        {
+          "id": "sa3",
+          "date": "2026-06-30",
+          "checkInTime": "08:50",
+          "checkOutTime": "17:05",
+          "status": "present"
+        }
+      ],
+      "salaryLogs": [
+        {
+          "id": "sl2",
+          "amount": 1200,
+          "payDate": "2026-06-16",
+          "status": "paid"
+        }
+      ]
+    },
+    {
+      "id": "u_tyvdnkvj5",
+      "name": "Aryan ",
+      "email": "aryan@gmail.com",
+      "password": "$2a$10$Ti/Bzqaua19ZnIv.4IpsQOfoMbLbp9QM1BabIqUFYk7Ybrpby08hm",
+      "phone": "7878058724",
+      "trainerId": "u3",
+      "role": "member",
+      "membershipStatus": "active",
+      "membershipExpiryDate": "2026-07-31T00:00:00.000Z",
+      "joinedAt": "2026-07-01T10:57:03.522Z",
+      "personalTrainingAddon": false,
+      "isDeactivated": false,
+      "isFrozen": false,
+      "fitnessGoals": "General Fitness"
+    }
+  ],
+  "plans": [
+    {
+      "id": "p1",
+      "name": "Basic Monthly",
+      "price": 49.99,
+      "durationMonths": 1,
+      "description": "Access to gym equipment and lockers"
+    },
+    {
+      "id": "p2",
+      "name": "Premium Quarterly",
+      "price": 129.99,
+      "durationMonths": 3,
+      "description": "Equipment + Group Classes + 1 Trainer consultation"
+    },
+    {
+      "id": "p3",
+      "name": "VIP Annual",
+      "price": 399.99,
+      "durationMonths": 12,
+      "description": "Unlimited access + All classes + Personal Trainer"
+    }
+  ],
+  "classes": [
+    {
+      "id": "c1",
+      "title": "Centrum Yoga Flow",
+      "trainerName": "Coach Sarah",
+      "date": "2026-07-01",
+      "startTime": "08:00",
+      "endTime": "09:00",
+      "maxCapacity": 15,
+      "bookedCount": 1
+    },
+    {
+      "id": "c2",
+      "title": "Centrum CrossFit",
+      "trainerName": "Trainer Mike",
+      "date": "2026-07-01",
+      "startTime": "17:30",
+      "endTime": "18:30",
+      "maxCapacity": 12,
+      "bookedCount": 0
+    },
+    {
+      "id": "c3",
+      "title": "Centrum Powerlifting",
+      "trainerName": "Trainer Alex",
+      "date": "2026-07-02",
+      "startTime": "10:00",
+      "endTime": "11:30",
+      "maxCapacity": 8,
+      "bookedCount": 0
+    }
+  ],
+  "bookings": [
+    {
+      "id": "b1",
+      "classSessionId": "c1",
+      "userId": "u2",
+      "bookedAt": "2026-07-01T10:54:44.219Z"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "a1",
+      "userId": "u2",
+      "checkInTime": "2026-06-30T10:54:44.219Z",
+      "status": "present"
+    }
+  ],
+  "workoutPlans": [
+    {
+      "id": "w1",
+      "userId": "u2",
+      "title": "Centrum Hypertrophy (Push Day)",
+      "description": "Focus on chest, shoulders, and triceps.",
+      "exercises": [
+        {
+          "name": "Incline Bench Press",
+          "sets": 4,
+          "reps": 8,
+          "weight": "70 kg"
+        },
+        {
+          "name": "Military Overhead Press",
+          "sets": 3,
+          "reps": 10,
+          "weight": "45 kg"
+        },
+        {
+          "name": "Dumbbell Lateral Raises",
+          "sets": 4,
+          "reps": 12,
+          "weight": "12 kg each"
+        }
+      ]
+    }
+  ],
+  "dietPlans": [
+    {
+      "id": "d1",
+      "userId": "u2",
+      "title": "Lean Bulking Macro Plan",
+      "description": "High-protein diet to support recovery.",
+      "meals": [
+        {
+          "mealTime": "Breakfast",
+          "items": "Scrambled eggs, Toast, Fruit Bowl",
+          "calories": 550
+        },
+        {
+          "mealTime": "Lunch",
+          "items": "Grilled Chicken, Brown Rice, Avocado",
+          "calories": 800
+        }
+      ]
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay1",
+      "userId": "u2",
+      "amount": 129.99,
+      "date": "2026-07-01",
+      "status": "paid",
+      "planName": "Premium Quarterly"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "eq1",
+      "name": "Centrum Treadmill T100",
+      "status": "working",
+      "lastServiceDate": "2026-07-01"
+    },
+    {
+      "id": "eq2",
+      "name": "Commercial Squat Rack S1",
+      "status": "working",
+      "lastServiceDate": "2026-07-01"
+    },
+    {
+      "id": "eq3",
+      "name": "Centrum Cable Crossover C4",
+      "status": "maintenance",
+      "lastServiceDate": "2026-07-01"
+    }
+  ],
+  "measurements": [
+    {
+      "id": "m_1",
+      "userId": "u2",
+      "weight": 78.5,
+      "bodyFat": 15.2,
+      "muscleMass": 38,
+      "loggedAt": "2026-07-01"
+    }
+  ]
+}
